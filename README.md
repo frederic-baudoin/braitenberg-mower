@@ -2,7 +2,7 @@
 
 **An interactive, no-code introduction to agents, evaluation functions and optimisation.**
 
-▶ **Live demo:** https://baudoin2020-cyber.github.io/mower/ (French by default, add `?lang=en` for English)
+▶ **Live demo:** https://frederic-baudoin.github.io/braitenberg-mower/ (French by default, add `?lang=en` for English)
 
 ![Screenshot of the simulator after optimisation](screenshot.png)
 
